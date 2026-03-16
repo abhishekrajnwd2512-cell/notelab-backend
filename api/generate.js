@@ -11,7 +11,7 @@ export default async function handler(req, res) {
 
   if (!API_KEY) return res.status(500).json({ error: 'API key not configured' });
 
-  const GEMINI_URL = `https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent?key=${API_KEY}`;
+  const GEMINI_URL = `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key=${API_KEY}`;
 
   try {
     let prompt = '';
